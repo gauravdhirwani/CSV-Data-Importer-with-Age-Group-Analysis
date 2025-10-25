@@ -1,0 +1,46 @@
+name.firstName,name.lastName,age,address.line1,address.line2,address.city,address.state,gender,contact.phone,preferences.newsletter,preferences.topics,meta.profile.visits,meta.profile.complete
+Rohit,Prasad,43,C-9 Green Residency,Landmark 44,Pune,Maharashtra,non-binary,+91-8912069105,true,health;food,0,true
+Aisha,Sharma,44,D-21 Lake View,Landmark 192,Mumbai,Maharashtra,non-binary,+91-6385379549,false,movies;travel;food,132,false
+Vikram,Patel,21,I-101 River View,Landmark 150,Delhi,Delhi,female,+91-8294072470,false,food;technology,250,true
+Priya,Khan,26,J-3 Lotus Park,Landmark 165,Bengaluru,Karnataka,male,+91-9282838191,false,education,116,false
+Rahul,Kulkarni,72,I-101 River View,Landmark 19,Hyderabad,Telangana,other,+91-9556641985,true,education;technology,85,false
+Sneha,Mehta,74,G-7 Palm Residency,Landmark 79,Chennai,Tamil Nadu,non-binary,+91-6879965015,false,sports,188,true
+Arjun,Iyer,40,"Flat 5B, Rose Tower",Landmark 43,Kolkata,West Bengal,other,+91-9723458120,true,movies;education,465,false
+Meera,Reddy,29,D-21 Lake View,Landmark 50,Jaipur,Rajasthan,male,+91-9402074156,true,travel,137,false
+Karan,Joshi,28,E-14 Hilltop,Landmark 132,Surat,Gujarat,other,+91-8802727036,true,education;technology;food,345,true
+Anita,Nair,56,I-101 River View,Landmark 7,Lucknow,Uttar Pradesh,male,+91-9594495863,false,technology;education,350,true
+Siddharth,Singh,47,H-2 Ocean Heights,Landmark 25,Pune,Maharashtra,female,+91-9887545713,true,health,188,true
+Leena,Gupta,64,H-2 Ocean Heights,Landmark 188,Mumbai,Maharashtra,male,+91-8617651001,false,technology,54,true
+Aman,Desai,52,G-7 Palm Residency,Landmark 138,Delhi,Delhi,non-binary,+91-6042994059,true,finance;technology,476,false
+Nisha,Bose,74,C-9 Green Residency,Landmark 42,Bengaluru,Karnataka,other,+91-9105873897,false,finance;sports,45,true
+Sameer,Chakraborty,66,C-9 Green Residency,Landmark 48,Hyderabad,Telangana,male,+91-9358075980,true,sports;food;movies,412,true
+Divya,Verma,50,J-3 Lotus Park,Landmark 40,Chennai,Tamil Nadu,non-binary,+91-6507266653,true,technology,58,false
+Rita,Malhotra,41,J-3 Lotus Park,Landmark 65,Kolkata,West Bengal,other,+91-7882958181,false,technology,41,false
+Kunal,Kapoor,19,E-14 Hilltop,Landmark 161,Jaipur,Rajasthan,other,+91-9754037883,true,travel;health,374,true
+Tanya,Agarwal,20,H-2 Ocean Heights,Landmark 144,Surat,Gujarat,male,+91-8059502779,false,health;education;movies,372,false
+Neha,Jain,44,G-7 Palm Residency,Landmark 79,Lucknow,Uttar Pradesh,non-binary,+91-8773396195,true,movies,190,false
+Vivek,Shah,16,I-101 River View,Landmark 149,Pune,Maharashtra,other,+91-6345277918,true,sports;food;education,318,true
+Anjali,Gupta,58,D-21 Lake View,Landmark 121,Mumbai,Maharashtra,male,+91-8775585527,false,health;finance;food,121,true
+Rohini,Rao,26,C-9 Green Residency,Landmark 160,Delhi,Delhi,non-binary,+91-6029168581,true,health;sports,476,true
+Tarun,Bhat,66,J-3 Lotus Park,Landmark 31,Bengaluru,Karnataka,other,+91-9268004005,false,sports,429,true
+Kavya,Das,29,J-3 Lotus Park,Landmark 95,Hyderabad,Telangana,male,+91-6355572123,false,food,140,true
+Manish,Kumar,18,D-21 Lake View,Landmark 174,Chennai,Tamil Nadu,non-binary,+91-7790625634,true,sports;technology;education,442,false
+Pooja,Roy,21,I-101 River View,Landmark 118,Kolkata,West Bengal,male,+91-8326629621,false,education;health;technology,369,true
+Ishaan,Sethi,45,"Flat 5B, Rose Tower",Landmark 1,Jaipur,Rajasthan,non-binary,+91-8468265961,true,movies;education,218,true
+Saurabh,Bhatt,75,A-563 Rakshak Society,Landmark 61,Surat,Gujarat,other,+91-7917506662,false,finance;travel,161,true
+Maya,Pandey,18,"Flat 5B, Rose Tower",Landmark 39,Lucknow,Uttar Pradesh,male,+91-8962364219,true,technology,284,true
+Shreya,Chopra,35,J-3 Lotus Park,Landmark 190,Pune,Maharashtra,other,+91-6351930278,true,technology,464,true
+Harsh,Saxena,33,A-563 Rakshak Society,Landmark 156,Mumbai,Maharashtra,female,+91-6239971186,false,health;finance,383,true
+Zoya,Tripathi,41,J-3 Lotus Park,Landmark 29,Delhi,Delhi,non-binary,+91-6968642307,true,technology;finance;travel,247,false
+Aditya,Nambiar,57,"Flat 5B, Rose Tower",Landmark 39,Bengaluru,Karnataka,non-binary,+91-6377253353,true,health;food;travel,321,false
+Sana,Mishra,70,G-7 Palm Residency,Landmark 21,Hyderabad,Telangana,non-binary,+91-9306477861,false,sports;technology;food,217,true
+Riya,Saxena,61,A-563 Rakshak Society,Landmark 17,Chennai,Tamil Nadu,male,+91-8619218084,true,finance,497,false
+Gaurav,Bhandari,17,C-9 Green Residency,Landmark 8,Kolkata,West Bengal,female,+91-8446922809,true,travel;finance;health,78,false
+Sonam,Bhattacharya,73,J-3 Lotus Park,Landmark 106,Jaipur,Rajasthan,other,+91-8550486163,false,travel,123,true
+Kriti,Narang,33,"Flat 5B, Rose Tower",Landmark 194,Surat,Gujarat,other,+91-8413540994,true,health;food,92,true
+Nitin,Bedi,44,C-9 Green Residency,Landmark 147,Lucknow,Uttar Pradesh,non-binary,+91-9273949100,true,movies,308,false
+Kavita,Dutta,51,J-3 Lotus Park,Landmark 168,Pune,Maharashtra,male,+91-9780585411,false,sports;movies;travel,31,false
+Deepak,Kohli,55,A-563 Rakshak Society,Landmark 10,Mumbai,Maharashtra,non-binary,+91-8584044706,true,health,41,true
+Esha,Nehru,49,C-9 Green Residency,Landmark 195,Delhi,Delhi,non-binary,+91-6079956118,false,education;health;finance,118,false
+Prateek,Khandelwal,23,H-2 Ocean Heights,Landmark 69,Bengaluru,Karnataka,male,+91-8112921465,true,finance;movies;education,376,false
+Simran,Jindal,34,D-21 Lake View,Landmark 176,Hyderabad,Telangana,female,+91-8334384106,false,sports;food;health,315,false
